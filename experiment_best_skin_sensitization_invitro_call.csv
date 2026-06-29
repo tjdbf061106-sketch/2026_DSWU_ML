@@ -1,0 +1,2 @@
+﻿task,model,best_cv_f1,test_accuracy,test_precision,test_recall,test_f1,test_roc_auc,best_params
+skin_sensitization_invitro_call,Logistic Regression,0.8815060908084164,0.8,0.7894736842105263,1.0,0.8823529411764706,0.5466666666666666,"{'model__C': 10, 'select__k': 20}"

@@ -1,0 +1,3 @@
+﻿task,source,endpoint,rows_before_smiles_standardization,unique_smiles_before_standardization,label_0,label_1,reason
+skin_sensitization_invivo_call,skin_sensitization.xlsx / Data_invivo,Call,2005,1147,1401,604,피부 과민성 in vivo 시험의 Active/Inactive 판정
+skin_sensitization_invitro_call,skin_sensitization.xlsx / Data_invitro,Call,2116,234,793,1323,피부 과민성 대체시험(in vitro)의 Active/Inactive 판정

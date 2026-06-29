@@ -1,0 +1,2 @@
+﻿model,best_cv_f1,test_accuracy,test_precision,test_recall,test_f1,test_roc_auc,best_params
+SVM,0.27777777777777773,0.8,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.8095238095238095,"{'model__C': 1, 'model__kernel': 'linear', 'select__k': 10}"

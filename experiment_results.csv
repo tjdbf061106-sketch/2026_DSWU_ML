@@ -1,0 +1,5 @@
+﻿model,best_cv_f1,test_accuracy,test_precision,test_recall,test_f1,test_roc_auc,best_params
+SVM,0.27777777777777773,0.8,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.8095238095238095,"{'model__C': 1, 'model__kernel': 'linear', 'select__k': 10}"
+Logistic Regression,0.27777777777777773,0.7,0.5,0.6666666666666666,0.5714285714285714,0.7619047619047619,"{'model__C': 1, 'select__k': 10}"
+Decision Tree,0.37777777777777777,0.7,0.5,0.6666666666666666,0.5714285714285714,0.6904761904761905,"{'model__max_depth': None, 'model__min_samples_split': 2, 'select__k': 100}"
+Random Forest,0.27777777777777773,0.5,0.3333333333333333,0.6666666666666666,0.4444444444444444,0.7857142857142857,"{'model__max_depth': None, 'model__min_samples_split': 2, 'model__n_estimators': 100, 'select__k': 10}"

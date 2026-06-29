@@ -1,0 +1,47 @@
+ICE version:,4.1
+File created:,2024-07-25
+,
+Column,Description
+Record_ID,Unique number identifying the record
+Data_Type,"Data type identifier (e.g., in vivo, in vitro, measured, predicted, ...)"
+Formulation_Name,Name of the formulation/mixture
+Formulation_ID,Unique number identifying a formulation or a mixture
+Chemical_Name,Name of tested chemical as reported in the initial dataset
+CASRN,Chemical Abstract Registry Number
+DTXSID,DSSTox substance identifier (unique substance identifier)
+Percent_Active_Ingredient,Percentage of a substance in a formulation or a mixture
+Concentration,The abundance of chemical present in the administered test substance
+Concentration_Units,Unit associated with the concentration value
+Mixture,Indicates whether the tested chemical is a formulation/mixture
+Assay,Test name
+Endpoint,Outcome of the assessment
+Response,Response value associated to an assay and endpoint
+Response_Unit,Unit associated with the response value
+Reference,Data reference
+SMILES,Chemical SMILES
+Preferred_Name,Chemical prefered name available in the DSSTox database
+Synonyms,Chemical synonyms from the DSSTox database
+URL_CompTox,URL to the EPA CompTox Chemical dashboard
+URL_CEBS,URL to the Chemical Effects in Biological Systems (CEBS)
+Species,Test species
+Reported_Strain,Strain as reported in source document
+Strain,Strain
+Sex,"Gender of animal including male, female, combined (male and female)"
+,
+Endpoint,Description
+Call,Overall bioactivity call (active or inactive)
+Breakthrough Time,The time it takes a chemical to penetrate through the membrane barrier
+Viability (18 hours),Percentage of cell survival at 18-hour timepoint
+Call (18 hours),Overall bioactivity call (active or inactive) at 42-hour timepoint
+Viability (42 hours),Percentage of cell survival at 42-hour timepoint
+Call (42 hours),Overall bioactivity call (active or inactive) at 18-hour timepoint
+Viability,Percentage of cell survival
+ET50,Estimated exposure time required to reduce cell viability by 50%
+Viability (3 minutes),Percentage of cell survival at 3-minute timepoint
+Viability (60 minutes),Percentage of cell survival at 60-minute timepoint
+Viability (240 minutes),Percentage of cell survival at 240-minute timepoint
+TER,Transcutaneous Electrical Resistance
+Positive reaction,"The percentage of tested individuals with a positive irritant reaction to the test material, relative to the total panel size"
+Qualitative classification,"The reported qualitative degree of skin irritation, based on the EU classification system"
+GHS classification,Dermal irritation hazard category based on the UN Globally Harmonised System of Classification and Labelling of Chemicals (GHS) classification scheme
+EPA classification,Dermal irritation hazard category based on the US Environmental Protection Agency (EPA) classification scheme

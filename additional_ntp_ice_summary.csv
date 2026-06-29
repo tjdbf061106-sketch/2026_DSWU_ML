@@ -1,0 +1,5 @@
+﻿task,source,endpoint,rows_before_smiles_standardization,unique_smiles_before_standardization,label_0,label_1,reason
+eye_irritation_ghs,eye_irritation.xlsx / Data,GHS Classification,230,175,55,175,피부 자극과 가까운 눈 자극성 분류 데이터
+endocrine_invitro_call,endocrine.xlsx / Data_invitro,Call,4441,163,1294,3147,Active/Inactive가 명확한 in vitro endocrine activity 데이터
+endocrine_invivo_call,endocrine.xlsx / Data_invivo,Call,954,217,333,621,Active/Inactive가 명확한 in vivo endocrine activity 데이터
+cancer_bacterial_mutagenicity,cancer.xlsx / Data,Bacterial mutagenicity,1932,1930,1223,709,cancer.xlsx 내에서 Positive/Negative 해석이 비교적 명확한 변이원성 데이터

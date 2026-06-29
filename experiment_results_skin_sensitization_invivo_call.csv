@@ -1,0 +1,5 @@
+﻿task,model,best_cv_f1,test_accuracy,test_precision,test_recall,test_f1,test_roc_auc,best_params
+skin_sensitization_invivo_call,Random Forest,0.5506209637357178,0.9215686274509803,0.8333333333333334,0.4166666666666667,0.5555555555555556,0.8626157407407408,"{'model__max_depth': None, 'model__min_samples_split': 2, 'model__n_estimators': 200, 'select__k': 20}"
+skin_sensitization_invivo_call,SVM,0.5696307335651597,0.9117647058823529,0.75,0.375,0.5,0.8819444444444444,"{'model__C': 10, 'model__kernel': 'rbf', 'select__k': 100}"
+skin_sensitization_invivo_call,Logistic Regression,0.5832750989983694,0.9068627450980392,0.7272727272727273,0.3333333333333333,0.45714285714285713,0.7773148148148148,"{'model__C': 1, 'select__k': 100}"
+skin_sensitization_invivo_call,Decision Tree,0.5407566996032637,0.8725490196078431,0.45454545454545453,0.4166666666666667,0.43478260869565216,0.7158564814814815,"{'model__max_depth': None, 'model__min_samples_split': 8, 'select__k': 50}"

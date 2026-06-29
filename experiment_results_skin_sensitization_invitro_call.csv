@@ -1,0 +1,5 @@
+﻿task,model,best_cv_f1,test_accuracy,test_precision,test_recall,test_f1,test_roc_auc,best_params
+skin_sensitization_invitro_call,Logistic Regression,0.8815060908084164,0.8,0.7894736842105263,1.0,0.8823529411764706,0.5466666666666666,"{'model__C': 10, 'select__k': 20}"
+skin_sensitization_invitro_call,SVM,0.8952494533889883,0.75,0.75,1.0,0.8571428571428571,0.7066666666666667,"{'model__C': 1, 'model__kernel': 'rbf', 'select__k': 10}"
+skin_sensitization_invitro_call,Random Forest,0.9090667525154196,0.75,0.7777777777777778,0.9333333333333333,0.8484848484848485,0.5466666666666666,"{'model__max_depth': 5, 'model__min_samples_split': 2, 'model__n_estimators': 200, 'select__k': 20}"
+skin_sensitization_invitro_call,Decision Tree,0.874180083482409,0.65,0.75,0.8,0.7741935483870968,0.7066666666666667,"{'model__max_depth': 3, 'model__min_samples_split': 8, 'select__k': 10}"

@@ -1,0 +1,5 @@
+﻿task,model,best_cv_f1,test_accuracy,test_precision,test_recall,test_f1,test_roc_auc,best_params
+skin_irritation_qualitative,Logistic Regression,0.5523809523809524,0.9,1.0,0.6666666666666666,0.8,0.9047619047619048,"{'model__C': 10, 'select__k': 50}"
+skin_irritation_qualitative,Decision Tree,0.6412698412698412,0.9,1.0,0.6666666666666666,0.8,0.8333333333333333,"{'model__max_depth': 5, 'model__min_samples_split': 4, 'select__k': 100}"
+skin_irritation_qualitative,Random Forest,0.6555555555555556,0.8,1.0,0.3333333333333333,0.5,0.9047619047619049,"{'model__max_depth': None, 'model__min_samples_split': 2, 'model__n_estimators': 200, 'select__k': 10}"
+skin_irritation_qualitative,SVM,0.5444444444444444,0.6,0.0,0.0,0.0,0.7619047619047619,"{'model__C': 10, 'model__kernel': 'rbf', 'select__k': 20}"
